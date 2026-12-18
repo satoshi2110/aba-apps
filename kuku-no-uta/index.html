@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>応用行動分析学の研究をもとに作った九九アプリ「九九の歌」｜iPhone・iPad</title>
+<meta name="description" content="「九九の歌」は、応用行動分析学（ABA）の研究をもとに作った、九九の練習アプリです。歌が答えを歌う前に自分で答える「テーププログラム」の考え方で、九九の正確さと流暢性（すらすら言えること）を練習します。無料・広告なし・課金なし。">
+<link rel="canonical" href="https://satoshi2110.github.io/aba-apps/kuku-no-uta/">
+<meta property="og:url" content="https://satoshi2110.github.io/aba-apps/kuku-no-uta/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="応用行動分析学の研究をもとに作った九九アプリ「九九の歌」">
+<meta property="og:description" content="答えを歌う前に、自分で答える。テーププログラムの考え方で、九九を正確に、すらすら。無料・広告なし。">
+<meta property="og:image" content="https://satoshi2110.github.io/aba-apps/kuku-no-uta/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837963961">
+<link rel="icon" href="img/icon-256.png">
+<link rel="apple-touch-icon" href="img/icon-256.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "九九の歌 - かけざんを歌でおぼえる",
+  "alternateName": "九九の歌",
+  "description": "応用行動分析学の研究をもとに作った、九九の練習アプリ。歌が答えを歌う前に自分で答える「テーププログラム」の考え方で、九九の正確さと流暢性を練習します。",
+  "operatingSystem": "iOS 17.0 以降",
+  "applicationCategory": "EducationalApplication",
+  "inLanguage": "ja",
+  "image": "https://satoshi2110.github.io/aba-apps/kuku-no-uta/img/icon-256.png",
+  "screenshot": "https://satoshi2110.github.io/aba-apps/kuku-no-uta/img/iphone-2-answer.jpg",
+  "installUrl": "https://apps.apple.com/jp/app/id6837963961",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+}
+</script>
+<style>
+  :root {
+    --bg: #fbf6ee;
+    --card: #ffffff;
+    --ink: #2e2a3d;
+    --sub: #5f5a6e;
+    --accent: #e0703a;
+    --accent-soft: #fbe3d4;
+    --green: #6fa86a;
+    --line: #ebe3d6;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Hiragino Maru Gothic ProN", "Zen Maru Gothic", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  header.site { padding: 18px 0; }
+  header.site .wrap { display: flex; align-items: center; gap: 12px; }
+  header.site img { width: 44px; height: 44px; border-radius: 10px; }
+  header.site span { font-weight: 700; font-size: 15px; }
+  header.site .back { display: inline-block; margin-top: 8px; font-size: 13px; }
+
+  .hero { padding: 24px 0 40px; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: center; }
+  .eyebrow { display: inline-block; background: var(--accent-soft); color: #a84a1c; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; }
+  h1 { font-size: clamp(24px, 6vw, 36px); line-height: 1.45; margin: 14px 0 16px; letter-spacing: .01em; }
+  h1 .app { color: var(--accent); }
+  .lead { color: var(--sub); margin: 0 0 22px; }
+  .cta { display: inline-flex; align-items: center; gap: 10px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 14px; }
+  .cta:hover { opacity: .9; }
+  .facts { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; color: var(--sub); }
+  .facts li { background: var(--card); border: 1px solid var(--line); padding: 3px 10px; border-radius: 999px; }
+  .hero figure { margin: 0; justify-self: center; }
+  .hero figure img { width: min(280px, 72vw); height: auto; border-radius: 22px; box-shadow: 0 10px 30px rgba(46,42,61,.12); }
+
+  section { padding: 40px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  h2 { font-size: clamp(20px, 4.6vw, 26px); line-height: 1.5; margin: 0 0 18px; }
+  h3 { font-size: 17px; margin: 0 0 6px; line-height: 1.5; }
+  .term { display: block; font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: .04em; margin-bottom: 2px; }
+  p { margin: 0 0 14px; }
+
+  .cards { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
+  .card p { margin: 0; color: var(--sub); font-size: 15px; }
+
+  .steps { counter-reset: s; list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 18px 14px 58px; position: relative; }
+  .steps li::before { content: counter(s); position: absolute; left: 18px; top: 14px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; font-size: 14px; display: grid; place-items: center; line-height: 1; }
+
+  .shots { display: flex; gap: 14px; overflow-x: auto; padding: 4px 2px 14px; scroll-snap-type: x mandatory; }
+  .shots figure { margin: 0; flex: 0 0 auto; scroll-snap-align: start; }
+  .shots img { width: 200px; height: auto; border-radius: 16px; border: 1px solid var(--line); display: block; }
+  .shots figcaption { font-size: 13px; color: var(--sub); margin-top: 6px; text-align: center; }
+
+  .note { background: #f3efe6; border-radius: var(--radius); padding: 18px 20px; font-size: 15px; color: var(--sub); }
+  .note strong { color: var(--ink); }
+
+  dl.faq { margin: 0; }
+  dl.faq dt { font-weight: 700; margin-top: 18px; }
+  dl.faq dt::before { content: "Q. "; color: var(--accent); }
+  dl.faq dd { margin: 4px 0 0; color: var(--sub); }
+
+  .bottom-cta { text-align: center; }
+  .bottom-cta p { color: var(--sub); }
+
+  footer { padding: 30px 0 50px; font-size: 13px; color: var(--sub); border-top: 1px solid var(--line); }
+  footer ul { list-style: none; padding: 0; margin: 0 0 12px; }
+  footer a { color: var(--sub); }
+
+  @media (min-width: 760px) {
+    .hero .wrap { grid-template-columns: 1.25fr .75fr; }
+    .cards { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <img src="img/icon-256.png" alt="九九の歌のアイコン" width="44" height="44">
+    <span>九九の歌 - かけざんを歌でおぼえる</span>
+  </div>
+  <div class="wrap"><a class="back" href="../">← 応用行動分析学をもとにしたアプリの一覧</a></div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">iPhone・iPad の九九アプリ</span>
+        <h1>応用行動分析学の研究をもとに作った、九九の練習アプリ<span class="app">「九九の歌」</span></h1>
+        <p class="lead">歌が九九の式を歌い、少し間をおいて答えを歌います。子どもは、答えが聞こえる前に自分で答えます。応用行動分析学（ABA）で研究されてきた「テーププログラム」の考え方で、九九を<strong>正確に</strong>、そして<strong>すらすら</strong>言えるまで練習します。</p>
+        <a class="cta" href="https://apps.apple.com/jp/app/id6837963961">App Store で見る（無料）</a>
+        <ul class="facts">
+          <li>無料</li><li>広告なし</li><li>App 内課金なし</li><li>ネットなしで使える</li><li>個人情報を集めない</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="img/iphone-2-answer.jpg" alt="答える画面。7×5 の式と、答えを入れるテンキー" width="600" height="1304">
+      </figure>
+    </div>
+  </div>
+
+  <section id="aba">
+    <div class="wrap">
+      <h2>応用行動分析学の考え方を、九九の練習に</h2>
+      <p>九九は、まちがえずに言えること（正確さ）に加えて、考えこまずにすぐ言えること（流暢性）が大切です。九九の歌は、行動分析学の学習指導の研究で使われてきた考え方を、歌と組み合わせて取り入れています。</p>
+      <div class="cards">
+        <div class="card">
+          <span class="term">テーププログラム（Taped Problems）</span>
+          <h3>答えを歌う前に、自分で答える</h3>
+          <p>録音された問題を聞き、答えが流れる前に答える練習法です。答えられなかったときは、すぐあとに正しい答えが聞こえます。九九の歌では、歌が「しちご」と歌ってから答えを歌うまでの間に、子どもが答えを入れます。</p>
+        </div>
+        <div class="card">
+          <span class="term">正確さから流暢性へ</span>
+          <h3>まずは正確に、それから速く</h3>
+          <p>童謡の「答える」は、答えを入れるまで待ちます。ポップスの「答える」は、曲のテンポにあわせて答えます。テンポは「ゆっくり」「ふつう」「はやい」の3つから選べます。</p>
+        </div>
+        <div class="card">
+          <span class="term">誤りのあとの練習</span>
+          <h3>まちがえた式は、すぐにもう一度</h3>
+          <p>まちがえた式や間に合わなかった式は、正しい答えを聞いたあと、もう一度出てきます。</p>
+        </div>
+        <div class="card">
+          <span class="term">プロンプトとフェーディング</span>
+          <h3>だんだん弱くなるヒント</h3>
+          <p>まちがえた式では、次に押す数字や答えの場所の○が光ります。できるようになるにつれて、ヒントは弱くなります。ヒントは「なし」「にがてだけ」「いつも」から選べます。</p>
+        </div>
+        <div class="card">
+          <span class="term">強化と目標</span>
+          <h3>正解すると、ほめる</h3>
+          <p>正解すると、画面に絵が出てほめます。段ごとに「1日の目標」を決めることもできます。</p>
+        </div>
+        <div class="card">
+          <span class="term">記録</span>
+          <h3>どの式が、どれだけできたか</h3>
+          <p>段ごとの1日の正答率を折れ線グラフで見られます。問題ごとの結果や、まちがえた答えも残ります。記録は端末の中にだけ残ります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>使いかた</h2>
+      <ol class="steps">
+        <li><strong>聞く</strong>　まずは歌を聞いて、九九のリズムに慣れます。</li>
+        <li><strong>答える</strong>　歌にあわせて、答えが聞こえる前に答えを入れます。</li>
+        <li><strong>曲を選ぶ</strong>　1〜9の段は、段ごとにちがう童謡のメロディで。2〜9の段は、テンポを選べるポップスでも練習できます。</li>
+        <li><strong>答え方を選ぶ</strong>　テンキー、選ぶボタン、答えの場所の○を押す、の3つから選べます。</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <h2>画面</h2>
+      <div class="shots">
+        <figure><img src="img/iphone-1-home.jpg" alt="はじめの画面。童謡とポップスを選ぶ" width="600" height="1304" loading="lazy"><figcaption>童謡とポップス</figcaption></figure>
+        <figure><img src="img/iphone-2-answer.jpg" alt="答える画面。テンキーで答えを入れる" width="600" height="1304" loading="lazy"><figcaption>答えを歌う前に答える</figcaption></figure>
+        <figure><img src="img/iphone-3-pop.jpg" alt="ポップスの画面。テンポを選ぶ" width="600" height="1304" loading="lazy"><figcaption>テンポを選べるポップス</figcaption></figure>
+        <figure><img src="img/iphone-4-cheer.jpg" alt="正解したときにほめる画面" width="600" height="1304" loading="lazy"><figcaption>正解すると、ほめる</figcaption></figure>
+        <figure><img src="img/iphone-5-hint.jpg" alt="ヒントで次に押す数字が光る画面" width="600" height="1304" loading="lazy"><figcaption>だんだん弱くなるヒント</figcaption></figure>
+        <figure><img src="img/iphone-6-record.jpg" alt="記録の画面。段ごとの正答率の折れ線グラフ" width="600" height="1304" loading="lazy"><figcaption>記録の折れ線グラフ</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="adults">
+    <div class="wrap">
+      <h2>保護者・先生・支援者の方へ</h2>
+      <p>大人の設定で、子どもに合わせて練習のしかたを変えられます。</p>
+      <ul>
+        <li>答え方（テンキー・選ぶボタン・○を押す）</li>
+        <li>ヒントの出し方（なし・にがてだけ・いつも）と、1日の目標</li>
+        <li>静かモード（音を小さくし、答えを待つ時間を2倍に）</li>
+        <li>○の並べ方、拍の音、ポップスで選ぶボタンの数</li>
+        <li>段ごと・問題ごと・日ごとの記録</li>
+      </ul>
+      <div class="note">
+        <p><strong>研究について</strong><br>
+        テーププログラムは、海外の査読付き研究で、かけ算などの計算の流暢性を高めたと報告されている練習法です。ただし、その多くは少人数の研究で、紙に答えを書く形で行われています。<strong>このアプリそのものの効果を調べた研究は、まだありません。</strong>九九の歌は、こうした研究を参考に作った練習の道具です。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>よくある質問</h2>
+      <dl class="faq">
+        <dt>応用行動分析学（ABA）とは何ですか？</dt>
+        <dd>行動とそのきっかけ・結果の関係を調べ、学びや暮らしに役立てる学問です。学習指導の分野では、「正確さ」と「流暢性」を分けて考え、練習のしかたを工夫する研究が多く行われてきました。</dd>
+        <dt>何年生から使えますか？</dt>
+        <dd>九九は小学2年生で習います。習う前の子は「聞く」から、習ったあとの子は「答える」で練習できます。</dd>
+        <dt>お金はかかりますか？</dt>
+        <dd>無料です。広告も App 内課金もありません。</dd>
+        <dt>Android でも使えますか？</dt>
+        <dd>いまは iPhone と iPad（iOS 17.0 以降）だけです。</dd>
+        <dt>ネットにつながっていなくても使えますか？</dt>
+        <dd>使えます。名前などの個人情報は集めず、記録はこの端末の中にだけ残ります。</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="bottom-cta">
+    <div class="wrap">
+      <h2>九九を、歌って、答えて、すらすらに</h2>
+      <p>iPhone・iPad で、無料で使えます。</p>
+      <a class="cta" href="https://apps.apple.com/jp/app/id6837963961">App Store で見る（無料）</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li>歌声：VOICEVOX:波音リツ（童謡の歌）</li>
+      <li>ポップスの曲：ACE-Step v1.5 で作成</li>
+      <li>童謡のメロディは、著作権の期間が過ぎた曲と昔からの民謡です。歌詞は使わず、九九の式だけを歌います。</li>
+    </ul>
+    <p><a href="https://satoshi2110.github.io/WordReading-privacy-policy/privacy-policy.html">プライバシーポリシー</a>　<a href="https://form.run/@zappawater-xwprJ4AhiZMYDa0tmdH4">お問い合わせ</a></p>
+    <p><a href="../">応用行動分析学をもとにしたアプリの一覧</a></p>
+    <p>© 2026 SATOSHI 2110</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>応用行動分析学（ABA）の研究をもとに作った学習アプリ｜iPhone・iPad</title>
+<meta name="description" content="応用行動分析学（ABA）の研究をもとに作った、子どもの学びのための iPhone・iPad アプリの一覧です。ひらがな・漢字の書き、読み、ことば、じゃんけん、左右、算数、九九。正確さから流暢性へ、手がかりを少しずつ減らす、すぐにほめる、記録してグラフで見る。">
+<link rel="canonical" href="https://satoshi2110.github.io/aba-apps/">
+<meta property="og:url" content="https://satoshi2110.github.io/aba-apps/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="応用行動分析学（ABA）の研究をもとに作った学習アプリ">
+<meta property="og:description" content="書く・読む・ことば・算数。応用行動分析学の考え方で作った iPhone・iPad アプリの一覧です。">
+<meta property="og:image" content="https://satoshi2110.github.io/aba-apps/kuku-no-uta/img/og.jpg">
+<link rel="icon" href="kuku-no-uta/img/icon-256.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "応用行動分析学（ABA）の研究をもとに作った学習アプリ",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "url": "https://apps.apple.com/jp/app/id6800126685", "name": "かなステップ"},
+    {"@type": "ListItem", "position": 2, "url": "https://apps.apple.com/jp/app/id6797331486", "name": "漢字ステップ - 小学生のなぞり書き練習"},
+    {"@type": "ListItem", "position": 3, "url": "https://apps.apple.com/jp/app/id6801607117", "name": "文節単位読みアプリ"},
+    {"@type": "ListItem", "position": 4, "url": "https://apps.apple.com/jp/app/id6838176901", "name": "ことばのずかん"},
+    {"@type": "ListItem", "position": 5, "url": "https://apps.apple.com/jp/app/id6792572994", "name": "ピタッと、ことば"},
+    {"@type": "ListItem", "position": 6, "url": "https://apps.apple.com/jp/app/id6772659229", "name": "じゃんけんランド"},
+    {"@type": "ListItem", "position": 7, "url": "https://apps.apple.com/jp/app/id6767586170", "name": "みぎひだり"},
+    {"@type": "ListItem", "position": 8, "url": "https://apps.apple.com/jp/app/id6835904228", "name": "ももたろう さんすう"},
+    {"@type": "ListItem", "position": 9, "url": "https://apps.apple.com/jp/app/id6837963961", "name": "九九の歌 - かけざんを歌でおぼえる"}
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #fbf6ee;
+    --card: #ffffff;
+    --ink: #2e2a3d;
+    --sub: #5f5a6e;
+    --accent: #e0703a;
+    --accent-soft: #fbe3d4;
+    --green: #5f9a5a;
+    --line: #ebe3d6;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Hiragino Maru Gothic ProN", "Zen Maru Gothic", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 20px; }
+
+  .hero { padding: 48px 0 36px; }
+  .eyebrow { display: inline-block; background: var(--accent-soft); color: #a84a1c; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; }
+  h1 { font-size: clamp(24px, 6vw, 38px); line-height: 1.45; margin: 14px 0 16px; }
+  .lead { color: var(--sub); margin: 0 0 18px; max-width: 40em; }
+  .jump { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+  .jump a { display: inline-block; text-decoration: none; background: var(--card); border: 1px solid var(--line); color: var(--ink); font-size: 14px; padding: 6px 14px; border-radius: 999px; }
+  .jump a:hover { border-color: var(--accent); }
+
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: clamp(20px, 4.6vw, 26px); line-height: 1.5; margin: 0 0 8px; }
+  .section-lead { color: var(--sub); margin: 0 0 20px; }
+  p { margin: 0 0 14px; }
+
+  .principles { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .principle { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .principle h3 { font-size: 16px; margin: 0 0 4px; }
+  .principle p { margin: 0; font-size: 15px; color: var(--sub); }
+  .term { display: block; font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: .04em; }
+
+  .apps { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .app { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: grid; grid-template-columns: 72px 1fr; gap: 14px 16px; align-items: start; }
+  .app img { width: 72px; height: 72px; border-radius: 16px; border: 1px solid var(--line); background: #f3efe6; overflow: hidden; color: transparent; font-size: 0; }
+  .app h3 { font-size: 18px; margin: 0; line-height: 1.45; }
+  .app .for { font-size: 13px; color: var(--sub); margin: 2px 0 8px; }
+  .app p { font-size: 15px; color: var(--sub); margin: 0 0 10px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0 0 12px; }
+  .tags li { font-size: 12px; color: var(--green); background: #eef5ec; padding: 2px 10px; border-radius: 999px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .btn { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; padding: 8px 16px; border-radius: 12px; }
+  .btn:hover { opacity: .9; }
+  .more { font-size: 14px; }
+
+  .note { background: #f3efe6; border-radius: var(--radius); padding: 18px 20px; font-size: 15px; color: var(--sub); }
+  .note strong { color: var(--ink); }
+
+  dl.faq { margin: 0; }
+  dl.faq dt { font-weight: 700; margin-top: 18px; }
+  dl.faq dt::before { content: "Q. "; color: var(--accent); }
+  dl.faq dd { margin: 4px 0 0; color: var(--sub); }
+
+  footer { padding: 30px 0 50px; font-size: 13px; color: var(--sub); border-top: 1px solid var(--line); }
+  footer a { color: var(--sub); }
+
+  @media (min-width: 760px) {
+    .principles { grid-template-columns: 1fr 1fr; }
+    .apps { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <span class="eyebrow">iPhone・iPad の学習アプリ</span>
+      <h1>応用行動分析学（ABA）の研究をもとに作った、子どもの学びのアプリ</h1>
+      <p class="lead">ひらがなや漢字を書く、文章を読む、ことばを覚える、じゃんけんや左右を知る、数をかぞえる、九九を言う。応用行動分析学で研究されてきた教え方を、一つずつアプリにしました。家庭でも、学校でも、療育の場でも使えます。</p>
+      <ul class="jump">
+        <li><a href="#write-read">書く・読む</a></li>
+        <li><a href="#words">ことば・わかる</a></li>
+        <li><a href="#math">算数</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="principles">
+    <div class="wrap">
+      <h2>どのアプリにも共通する、ABA の考え方</h2>
+      <p class="section-lead">応用行動分析学（Applied Behavior Analysis）は、行動と、そのきっかけ・結果の関係を調べて、学びや暮らしに役立てる学問です。アプリには、次の考え方を取り入れています。</p>
+      <div class="principles">
+        <div class="principle">
+          <span class="term">正確性から流暢性へ</span>
+          <h3>まずは正しく、それから、すらすら</h3>
+          <p>まちがえずにできる（正確さ）ようになったら、時間を区切った練習で、すぐにできる（流暢性）まで伸ばします。</p>
+        </div>
+        <div class="principle">
+          <span class="term">プロンプトとフェーディング・エラーレス学習</span>
+          <h3>手がかりを、少しずつ減らす</h3>
+          <p>はじめはお手本やヒントをはっきり出して、まちがいを減らします。できるようになるにつれて、手がかりを弱くしていきます。</p>
+        </div>
+        <div class="principle">
+          <span class="term">即時フィードバックと強化</span>
+          <h3>できたら、すぐにほめる</h3>
+          <p>答えた直後に、正しいかどうかを知らせ、できたことをほめます。</p>
+        </div>
+        <div class="principle">
+          <span class="term">測定と記録</span>
+          <h3>記録して、グラフで見る</h3>
+          <p>正答率や、決まった時間にできた数を記録し、グラフで変化を見られます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="write-read">
+    <div class="wrap">
+      <h2>書く・読む</h2>
+      <p class="section-lead">文字を正しく書く、すらすら書く、意味のまとまりで読む、絵とことばを結びつける。</p>
+      <div class="apps">
+        <article class="app">
+          <img src="img/apps/6800126685.png" alt="かなステップのアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>かなステップ</h3>
+            <div class="for">ひらがな・カタカナの書き練習</div>
+            <p>お手本をなぞる段階から、見て書く、かくして書く段階へ。正しく書けたら、30秒のタイムアタックで「はやく、正しく」書く練習に進みます。</p>
+            <ul class="tags"><li>正確性→流暢性</li><li>プレシジョン・ティーチング</li><li>フェーディング</li><li>記録グラフ</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6800126685">App Store で見る</a></div>
+          </div>
+        </article>
+        <article class="app">
+          <img src="img/apps/6797331486.png" alt="漢字ステップのアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>漢字ステップ</h3>
+            <div class="for">小学生の漢字のなぞり書き練習</div>
+            <p>書き順を一画ずつ示し、6段階でヒントを減らして、自分で書けるところまで進みます。タイムアタックで、すらすら書く練習も。絵と漢字、部首を合わせる練習もあります。</p>
+            <ul class="tags"><li>正確性→流暢性</li><li>フェーディング</li><li>見本合わせ</li><li>記録グラフ</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6797331486">App Store で見る</a></div>
+          </div>
+        </article>
+        <article class="app">
+          <img src="img/apps/6801607117.png" alt="文節単位読みアプリのアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>文節単位読みアプリ</h3>
+            <div class="for">文字を一つずつ拾い読みしてしまう子の、文章読み</div>
+            <p>教科書やプリントをカメラで取りこみ、タップするごとに文節を一つずつ出します。意味のまとまりで読む練習ができます。お手本の音声と、読んだ時間の記録つき。</p>
+            <ul class="tags"><li>中川ほか（2013）の研究にもとづく</li><li>お手本</li><li>記録グラフ</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6801607117">App Store で見る</a></div>
+          </div>
+        </article>
+        <article class="app">
+          <img src="img/apps/6838176901.png" alt="ことばのずかんのアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>ことばのずかん</h3>
+            <div class="for">絵と ひらがなのことばを結びつける</div>
+            <p>事前のアセスメントで読めることばを確かめ、絵とことばの対提示・3択・文字ならべで練習し、事後にもう一度確かめます。読めたことばは、ずかんに集まります。</p>
+            <ul class="tags"><li>事前・事後アセスメント</li><li>対提示</li><li>即時強化</li><li>記録グラフ</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6838176901">App Store で見る</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="words">
+    <div class="wrap">
+      <h2>ことば・わかる</h2>
+      <p class="section-lead">文を組み立てる、ルールや関係を理解する。</p>
+      <div class="apps">
+        <article class="app">
+          <img src="img/apps/6792572994.png" alt="ピタッと、ことばのアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>ピタッと、ことば</h3>
+            <div class="for">「わたす・もらう・あげる・くれる」の文の組み立て</div>
+            <p>見本の動きを見ながら、カードを並べて「だれが・だれに・なにを」の文を作ります。発達障害のあるお子さんの言語指導の研究（清水・山本, 1998）の手続きに沿って作りました。</p>
+            <ul class="tags"><li>研究の手続きに沿う</li><li>ヒント</li><li>本人の動画を見本に</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6792572994">App Store で見る</a></div>
+          </div>
+        </article>
+        <article class="app">
+          <img src="img/apps/6772659229.png" alt="じゃんけんランドのアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>じゃんけんランド</h3>
+            <div class="for">じゃんけんのルールを基礎から</div>
+            <p>石・ハサミ・紙の力関係を見て学ぶところから、手の形だけで勝ち負けを判断するところまで、5つのステージで進みます。</p>
+            <ul class="tags"><li>刺激ペアリング観察手続き（SPOP）</li><li>見本合わせ（MTS）</li><li>エラーレス学習</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6772659229">App Store で見る</a></div>
+          </div>
+        </article>
+        <article class="app">
+          <img src="img/apps/6767586170.png" alt="みぎひだりのアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>みぎひだり</h3>
+            <div class="for">左右と、相手から見た左右（他者視点）</div>
+            <p>宇宙を探検しながら、8つのステップで「みぎ・ひだり」を学びます。最後は、向かい合った相手から見た左右に進みます。</p>
+            <ul class="tags"><li>スモールステップ</li><li>視覚的プロンプトとフェーディング</li><li>般化</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6767586170">App Store で見る</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="math">
+    <div class="wrap">
+      <h2>算数</h2>
+      <p class="section-lead">かぞえる・たしざんから、九九まで。正確さと流暢性の両方を練習します。</p>
+      <div class="apps">
+        <article class="app">
+          <img src="img/apps/6835904228.png" alt="ももたろう さんすうのアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>ももたろう さんすう</h3>
+            <div class="for">幼児〜小学校低学年の算数（かぞえる〜たしざん）</div>
+            <p>「ていねいに」で正確さを、「ちからだめし」の1分間チャレンジで今の力を、「はやく」で流暢性を育てます。1分あたりの正答数を記録します。</p>
+            <ul class="tags"><li>正確性→流暢性</li><li>1分間の測定</li><li>目標と強化</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6835904228">App Store で見る</a></div>
+          </div>
+        </article>
+        <article class="app">
+          <img src="kuku-no-uta/img/icon-256.png" alt="九九の歌のアイコン" width="72" height="72" loading="lazy">
+          <div>
+            <h3>九九の歌</h3>
+            <div class="for">かけ算九九を、歌って答えて覚える</div>
+            <p>歌が九九の式を歌い、答えを歌う前に子どもが答えます。「テーププログラム（Taped Problems）」の考え方で、正確さと流暢性を練習します。</p>
+            <ul class="tags"><li>テーププログラム</li><li>正確性→流暢性</li><li>フェーディング</li><li>記録グラフ</li></ul>
+            <div class="links"><a class="btn" href="https://apps.apple.com/jp/app/id6837963961">App Store で見る</a><a class="more" href="kuku-no-uta/">くわしく</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>使う前に知っておいてほしいこと</h2>
+      <div class="note">
+        <p>どのアプリも、応用行動分析学の研究で使われてきた教え方や手続きを参考に作った、練習の道具です。<strong>それぞれのアプリそのものの効果を調べた研究は、まだありません。</strong>診断や治療をするものでもありません。お子さんに合うかどうかは、使いながら記録を見て、ご家庭や支援者の方で確かめてください。</p>
+      </div>
+      <dl class="faq">
+        <dt>応用行動分析学（ABA）とは何ですか？</dt>
+        <dd>行動と、そのきっかけ・結果の関係を調べ、学びや暮らしに役立てる学問です。自閉スペクトラム症のある子の療育で知られていますが、文字の読み書きや計算の練習など、学習指導の研究も多く行われてきました。</dd>
+        <dt>お金はかかりますか？</dt>
+        <dd>どのアプリも無料でダウンロードできます。</dd>
+        <dt>どの端末で使えますか？</dt>
+        <dd>iPhone と iPad です。Android 版はありません。</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://form.run/@zappawater-xwprJ4AhiZMYDa0tmdH4">お問い合わせ</a></p>
+    <p>© 2026 SATOSHI 2110</p>
+  </div>
+</footer>
+
+</body>
+</html>
