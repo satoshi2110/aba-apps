@@ -73,6 +73,12 @@
   .principle h3 { font-size: 16px; margin: 0 0 4px; }
   .principle p { margin: 0; font-size: 15px; color: var(--sub); }
   .term { display: block; font-size: 12px; font-weight: 700; color: var(--green); letter-spacing: .04em; }
+  .section-lead strong { color: var(--ink); }
+  .abc { list-style: none; padding: 0; margin: 0 0 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .abc li { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 6px; text-align: center; }
+  .abc li + li::before { content: "→"; position: absolute; left: -17px; top: 50%; transform: translateY(-50%); color: var(--accent); font-weight: 700; }
+  .abc b { display: block; font-size: clamp(17px, 4.6vw, 26px); margin: 4px 0 2px; white-space: nowrap; }
+  .abc small { display: block; font-size: 12px; color: var(--sub); line-height: 1.5; }
 
   .apps { display: grid; grid-template-columns: 1fr; gap: 14px; }
   .app { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: grid; grid-template-columns: 72px 1fr; gap: 14px 16px; align-items: start; }
@@ -123,7 +129,13 @@
   <section id="principles">
     <div class="wrap">
       <h2>どのアプリにも共通する、ABA の考え方</h2>
-      <p class="section-lead">応用行動分析学（Applied Behavior Analysis）は、行動と、そのきっかけ・結果の関係を調べて、学びや暮らしに役立てる学問です。アプリには、次の考え方を取り入れています。</p>
+      <p class="section-lead">応用行動分析学（ABA）にもとづく学習指導では、<strong>先行事象</strong>・<strong>行動</strong>・<strong>結果事象</strong>の3つを1組の基本のブロック（三項随伴性）として、学習を進めていきます。たとえば、たし算なら次のようになります。</p>
+      <ol class="abc">
+        <li><span class="term">先行事象</span><b>1＋1＝</b><small>問題が出る</small></li>
+        <li><span class="term">行動</span><b>2</b><small>子どもが答える</small></li>
+        <li><span class="term">結果事象</span><b>正解！</b><small>フィードバック</small></li>
+      </ol>
+      <p class="section-lead">どのアプリも、この3つの流れをくり返しながら進みます。そのうえで、次の4つの考え方を取り入れています。</p>
       <div class="principles">
         <div class="principle">
           <span class="term">正確性から流暢性へ</span>
